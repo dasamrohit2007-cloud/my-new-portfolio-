@@ -17,7 +17,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: npm install
+      - run: npm install --legacy-peer-deps
+      - run: npm install react-is --no-save --legacy-peer-deps
+      - run: sed -i "s#'/src/assets/#'/my-new-portfolio-/src/assets/#g" src/data/portfolioData.ts
       - run: npx vite build --base=/my-new-portfolio-/
       - uses: actions/upload-pages-artifact@v3
         with:
