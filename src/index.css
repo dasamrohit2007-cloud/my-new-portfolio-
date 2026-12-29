@@ -1,0 +1,243 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Accent Colors */
+  --color-accent-lime: #D9F99D;
+  --color-accent-lavender: #DDD6FE;
+  --color-accent-peach: #FED7AA;
+
+  /* Light Palette Tokens (Stitch Editorial Canvas) */
+  --color-light-primary: #000000;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #1B1B1E;
+  --color-light-on-primary-container: #FFFFFF;
+  --color-light-secondary: #5F5E5F;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #E5E1E3;
+  --color-light-on-secondary-container: #1C1B1C;
+  --color-light-background: #FDFBF9;
+  --color-light-on-background: #1C1B1C;
+  --color-light-surface: #FDFBF9;
+  --color-light-surface-dim: #EBE7E4;
+  --color-light-surface-bright: #FFFFFF;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F7F4F1;
+  --color-light-surface-container: #F1EDE9;
+  --color-light-surface-container-high: #EBE7E2;
+  --color-light-surface-container-highest: #E5E0DB;
+  --color-light-on-surface: #1C1B1C;
+  --color-light-on-surface-variant: #47464B;
+  --color-light-outline: #77767B;
+  --color-light-outline-variant: #C8C5CB;
+
+  /* Typography */
+  --font-display: "Crimson Pro", Georgia, serif;
+  --font-headline: "Crimson Pro", Georgia, serif;
+  --font-title: "PT Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "PT Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-label: "PT Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "PT Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Radius */
+  --radius-sm: 6px;
+  --radius-DEFAULT: 12px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-xl: 24px;
+}
+
+@layer base {
+  html {
+    background-color: #FDFBF9;
+    color: #1C1B1C;
+    font-family: var(--font-body);
+  }
+
+  body {
+    overflow-x: clip;
+  }
+
+  dialog::backdrop {
+    background-color: rgba(0, 0, 0, 0.42);
+    backdrop-filter: blur(4px);
+  }
+}
+
+/* 3D Perspective Stage & Animations */
+.perspective-stage {
+  perspective: 1200px;
+  transform-style: preserve-3d;
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translate3d(0, 0px, 24px) rotateY(-12deg) rotateX(5deg);
+  }
+  50% {
+    transform: translate3d(0, -10px, 34px) rotateY(-8deg) rotateX(3deg);
+  }
+}
+
+@keyframes floatSlowRight {
+  0%, 100% {
+    transform: translate3d(0, 0px, 24px) rotateY(12deg) rotateX(5deg);
+  }
+  50% {
+    transform: translate3d(0, -12px, 34px) rotateY(8deg) rotateX(3deg);
+  }
+}
+
+@keyframes floatFront {
+  0%, 100% {
+    transform: translate3d(0, 0px, 48px) rotateY(-3deg) rotateX(2deg);
+  }
+  50% {
+    transform: translate3d(0, -8px, 58px) rotateY(3deg) rotateX(0deg);
+  }
+}
+
+@keyframes orbitHaloSpin {
+  0% {
+    transform: translate(-50%, -50%) rotateX(72deg) rotateY(-8deg) rotateZ(0deg);
+  }
+  50% {
+    transform: translate(-50%, -50%) rotateX(68deg) rotateY(8deg) rotateZ(180deg);
+  }
+  100% {
+    transform: translate(-50%, -50%) rotateX(72deg) rotateY(-8deg) rotateZ(360deg);
+  }
+}
+
+@keyframes spinBadge {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes wordRevealUp {
+  0% {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes wordCycleIn {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 12px, -20px) rotateX(-55deg);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) rotateX(0deg);
+  }
+}
+
+@keyframes connectorFlow {
+  from {
+    stroke-dashoffset: 32;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes marqueeScroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.orbit-card-left {
+  animation: floatSlow 6s ease-in-out infinite;
+  transform-style: preserve-3d;
+}
+
+.orbit-card-right {
+  animation: floatSlowRight 6.8s ease-in-out infinite;
+  transform-style: preserve-3d;
+}
+
+.orbit-card-front {
+  animation: floatFront 5.4s ease-in-out infinite;
+  transform-style: preserve-3d;
+}
+
+.orbit-halo {
+  animation: orbitHaloSpin 18s linear infinite;
+  transform-style: preserve-3d;
+}
+
+.depth-layer {
+  transform-style: preserve-3d;
+  transition: transform 200ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+.badge-spin {
+  animation: spinBadge 22s linear infinite;
+  transform-origin: center;
+}
+
+.word-reveal {
+  animation: wordRevealUp 0.65s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.word-cycle-active {
+  display: inline-block;
+  transform-origin: 50% 60%;
+  animation: wordCycleIn 0.55s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.connector-animated {
+  stroke-dasharray: 6 6;
+  animation: connectorFlow 2.4s linear infinite;
+}
+
+.portrait-fade {
+  -webkit-mask-image: linear-gradient(to bottom, black 74%, transparent 100%);
+  mask-image: linear-gradient(to bottom, black 74%, transparent 100%);
+}
+
+.tilt-card {
+  transform-style: preserve-3d;
+  transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marqueeScroll 32s linear infinite;
+}
+
+.marquee-track:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .orbit-card-left,
+  .orbit-card-right,
+  .orbit-card-front,
+  .orbit-halo,
+  .badge-spin,
+  .word-reveal,
+  .word-cycle-active,
+  .connector-animated,
+  .marquee-track {
+    animation: none !important;
+  }
+
+  .tilt-card,
+  .depth-layer {
+    transition: none !important;
+  }
+}

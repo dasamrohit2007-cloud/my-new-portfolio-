@@ -1,0 +1,913 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dasam Rohith Pavan Kumar — Entrepreneur, Consultant &amp; Founder</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="53ea6880bccf2e19===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent-lime': '#D9F99D',
+        'accent-lavender': '#DDD6FE',
+        'accent-peach': '#FED7AA',
+        'light-primary': '#000000',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1B1B1E',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#5F5E5F',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E5E1E3',
+        'light-on-secondary-container': '#1C1B1C',
+        'light-tertiary': '#18181B',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-background': '#FDFBF9',
+        'light-on-background': '#1C1B1C',
+        'light-surface': '#FDFBF9',
+        'light-surface-dim': '#EBE7E4',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F4F1',
+        'light-surface-container': '#F1EDE9',
+        'light-surface-container-high': '#EBE7E2',
+        'light-surface-container-highest': '#E5E0DB',
+        'light-on-surface': '#1C1B1C',
+        'light-on-surface-variant': '#47464B',
+        'light-outline': '#77767B',
+        'light-outline-variant': '#C8C5CB',
+        'dark-primary': '#FFFFFF',
+        'dark-on-primary': '#1B1B1E',
+        'dark-primary-container': '#2B2A2D',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#C9C6C7',
+        'dark-on-secondary': '#1C1B1C',
+        'dark-secondary-container': '#3A393B',
+        'dark-on-secondary-container': '#E5E2E1',
+        'dark-tertiary': '#CBC6BD',
+        'dark-on-tertiary': '#1D1B16',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-background': '#141313',
+        'dark-on-background': '#E5E2E1',
+        'dark-surface': '#141313',
+        'dark-surface-dim': '#0E0E0E',
+        'dark-surface-bright': '#2B2A2A',
+        'dark-surface-container-lowest': '#0E0E0E',
+        'dark-surface-container-low': '#1C1B1C',
+        'dark-surface-container': '#201F20',
+        'dark-surface-container-high': '#2B2A2A',
+        'dark-surface-container-highest': '#353435',
+        'dark-on-surface': '#E5E2E1',
+        'dark-on-surface-variant': '#C8C5CB',
+        'dark-outline': '#919095',
+        'dark-outline-variant': '#47464B',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['72px', { lineHeight: '74px', letterSpacing: '-1.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'headline-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.75px', fontWeight: '500' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'headline-md': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '450ms',
+        'float-orbit': '6000ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'float-orbit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'float-orbit': 'ease-in-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Mono&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    /* 3D Perspective Stage & Animations */
+    .perspective-stage {
+      perspective: 1200px;
+      transform-style: preserve-3d;
+    }
+
+    @keyframes floatSlow {
+      0%, 100% { transform: translate3d(0, 0px, 24px) rotateY(-14deg) rotateX(6deg); }
+      50% { transform: translate3d(0, -10px, 36px) rotateY(-10deg) rotateX(4deg); }
+    }
+    @keyframes floatSlowRight {
+      0%, 100% { transform: translate3d(0, 0px, 24px) rotateY(14deg) rotateX(6deg); }
+      50% { transform: translate3d(0, -12px, 36px) rotateY(10deg) rotateX(4deg); }
+    }
+    @keyframes floatFront {
+      0%, 100% { transform: translate3d(0, 0px, 48px) rotateY(-4deg) rotateX(2deg); }
+      50% { transform: translate3d(0, -8px, 60px) rotateY(4deg) rotateX(0deg); }
+    }
+    @keyframes orbitHaloSpin {
+      0% { transform: translate(-50%, -50%) rotateX(72deg) rotateY(-8deg) rotateZ(0deg); }
+      50% { transform: translate(-50%, -50%) rotateX(68deg) rotateY(8deg) rotateZ(180deg); }
+      100% { transform: translate(-50%, -50%) rotateX(72deg) rotateY(-8deg) rotateZ(360deg); }
+    }
+    @keyframes spinBadge {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes wordRevealUp {
+      0% { opacity: 0; transform: translateY(16px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes wordCycleIn {
+      0% { opacity: 0; transform: translate3d(0, 14px, -24px) rotateX(-65deg); }
+      100% { opacity: 1; transform: translate3d(0, 0, 0) rotateX(0deg); }
+    }
+
+    .orbit-card-left {
+      animation: floatSlow 6s ease-in-out infinite;
+      transform-style: preserve-3d;
+    }
+    .orbit-card-right {
+      animation: floatSlowRight 6.8s ease-in-out infinite;
+      transform-style: preserve-3d;
+    }
+    .orbit-card-front {
+      animation: floatFront 5.4s ease-in-out infinite;
+      transform-style: preserve-3d;
+    }
+    .orbit-halo {
+      animation: orbitHaloSpin 18s linear infinite;
+      transform-style: preserve-3d;
+    }
+    .depth-layer {
+      transform-style: preserve-3d;
+      transition: transform 200ms cubic-bezier(0.2, 0, 0, 1);
+    }
+    .badge-spin {
+      animation: spinBadge 22s linear infinite;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+    .word-reveal {
+      animation: wordRevealUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
+    }
+    .word-cycle-active {
+      display: inline-block;
+      transform-origin: 50% 60%;
+      animation: wordCycleIn 0.55s cubic-bezier(0.16, 1, 0.3, 1) both;
+    }
+
+    .portrait-fade {
+      -webkit-mask-image: linear-gradient(to bottom, black 72%, transparent 100%);
+      mask-image: linear-gradient(to bottom, black 72%, transparent 100%);
+    }
+
+    @keyframes connectorFlow {
+      from { stroke-dashoffset: 32; }
+      to { stroke-dashoffset: 0; }
+    }
+    .connector-animated {
+      stroke-dasharray: 6 6;
+      animation: connectorFlow 2.4s linear infinite;
+    }
+
+    .tilt-card {
+      transform-style: preserve-3d;
+      transition: transform 220ms cubic-bezier(0.2, 0, 0, 1), opacity 450ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .orbit-card-left, .orbit-card-right, .orbit-card-front, .orbit-halo, .badge-spin, .word-reveal, .word-cycle-active, .connector-animated {
+        animation: none !important;
+      }
+      .tilt-card, .depth-layer {
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary selection:text-light-on-primary">
+
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Navigation -->
+    <header class="sticky top-0 z-40 bg-light-surface/90 backdrop-blur-md">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+        <a href="#top" class="flex items-center gap-gutter-xs text-light-on-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary rounded-sm">
+          <span class="font-title text-title-lg tracking-tight" data-design-text-token="title-lg">Rohith Dasam</span>
+          <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">®</span>
+        </a>
+
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-gutter-xs bg-light-surface-container-low p-1 rounded-full border border-light-outline-variant/40">
+          <a href="#about" class="px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest text-light-on-surface shadow-sm transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">About</span>
+          </a>
+          <a href="#skills" class="px-gutter-md py-1.5 rounded-full text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Skills</span>
+          </a>
+          <a href="../dashboards-showcase/DashboardsShowcase.html" class="px-gutter-md py-1.5 rounded-full text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Dashboards</span>
+          </a>
+          <a href="../video-gallery/VideoGallery.html" class="px-gutter-md py-1.5 rounded-full text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Videos</span>
+          </a>
+          <a href="#contact" class="px-gutter-md py-1.5 rounded-full text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Contact</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: button-with-icon -->
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="openInstallModal()" class="inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary px-gutter-lg py-2.5 rounded-full transition-transform duration-state-change ease-state-change hover:scale-[1.02] active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Install the app</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- HERO SECTION (Matching Reference UI/UX + 3D Orbiting Cards) -->
+      <section id="about" class="relative overflow-hidden pt-gutter-lg pb-section">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin relative">
+
+          <!-- Top-Right Rotating Circular Badge (from reference) -->
+          <div class="hidden lg:flex absolute right-10 top-6 w-24 h-24 items-center justify-center select-none pointer-events-none" aria-hidden="true">
+            <svg viewBox="0 0 100 100" class="w-24 h-24 badge-spin text-light-on-surface">
+              <defs>
+                <path id="badgeCircle" d="M 50, 50 m -37, 0 a 37,37 0 1,1 74,0 a 37,37 0 1,1 -74,0"></path>
+              </defs>
+              <text class="fill-current font-label text-label-sm uppercase tracking-widest">
+                <textPath href="#badgeCircle" startOffset="0%">
+                  FOUNDER • CONSULTANT • BUILDER •
+                </textPath>
+              </text>
+            </svg>
+            <span class="material-symbols-outlined absolute text-title-lg text-light-on-surface">spark</span>
+          </div>
+
+          <!-- Center Editorial Headline & Animated Words -->
+          <div class="max-w-3xl mx-auto text-center relative z-20">
+            <div class="inline-flex items-center gap-gutter-sm px-gutter-md py-1.5 rounded-full bg-light-surface-container-low border border-light-outline-variant/40 mb-gutter-md word-reveal">
+              <span class="w-2 h-2 rounded-full bg-light-primary"></span>
+              <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">
+                Dasam Rohith Pavan Kumar •
+              </span>
+              <span id="animated-role-word" class="font-label text-label-md text-light-on-surface word-cycle-active" data-design-text-token="label-md">
+                Entrepreneur
+              </span>
+            </div>
+
+            <h1 class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance word-reveal">
+              Smarter growth<br>
+              <em class="italic font-normal">for ambitious</em>
+              <span id="animated-hero-word" class="italic font-normal inline-block word-cycle-active">brands.</span>
+            </h1>
+
+            <p class="mt-gutter-md font-body text-body-lg text-light-on-surface-variant max-w-xl mx-auto text-pretty word-reveal">
+              Consultant &amp; founder turning <strong class="text-light-on-surface font-bold">ads marketing</strong>, <strong class="text-light-on-surface font-bold">BI dashboards</strong>, <strong class="text-light-on-surface font-bold">automation</strong>, and <strong class="text-light-on-surface font-bold">video</strong> into measurable scale.
+            </p>
+
+            <!-- Primary & Secondary Hero CTAs -->
+            <div class="mt-gutter-lg flex flex-wrap items-center justify-center gap-gutter-md word-reveal">
+              <!-- COMPONENT: button-primary -->
+              <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="openBookingModal()" class="inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary px-gutter-lg py-3 rounded-full shadow-lg transition-transform duration-state-change ease-state-change hover:scale-[1.03] active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Book a call</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </button>
+
+              <!-- COMPONENT: button-secondary -->
+              <a href="#videos" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant/60 px-gutter-lg py-3 rounded-full shadow-sm transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">play_circle</span>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Watch videos</span>
+              </a>
+            </div>
+
+            <blockquote class="mt-gutter-md font-display text-title-lg italic text-light-on-surface-variant text-balance word-reveal" data-design-text-token="title-lg">
+              “Data without action is noise — automate the signal, and scale what works.”
+            </blockquote>
+          </div>
+
+          <!-- Central 3D Orbiting Stage (Portrait + Floating Cards + Curved Connectors) -->
+          <div id="hero-3d-stage" class="relative mt-gutter-xl min-h-[460px] md:min-h-[540px] flex items-end justify-center perspective-stage">
+
+            <!-- Subtle Curved SVG Connector Lines (matching reference) -->
+            <svg class="hidden md:block absolute inset-0 w-full h-full pointer-events-none z-0" viewBox="0 0 1200 540" fill="none" aria-hidden="true">
+              <path d="M 190 120 Q 260 280 460 270" stroke="currentColor" stroke-opacity="0.22" stroke-width="1.5" class="text-light-outline connector-animated"></path>
+              <path d="M 1010 155 Q 920 310 740 275" stroke="currentColor" stroke-opacity="0.22" stroke-width="1.5" class="text-light-outline connector-animated"></path>
+            </svg>
+
+            <!-- Floating Side Card Left (Turn thoughts / data into progress) -->
+            <div data-depth="22" class="depth-layer hidden lg:block absolute left-6 top-6 z-20 w-56 -rotate-6 transition-transform duration-surface-enter ease-surface-enter hover:rotate-0">
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest/95 backdrop-blur-md border border-light-outline-variant/40 rounded-xl p-gutter-md shadow-xl">
+                <div class="w-8 h-8 rounded-full bg-light-surface-container-low flex items-center justify-center mb-gutter-sm">
+                  <span class="material-symbols-outlined text-title-md text-light-on-surface" aria-hidden="true">graphic_eq</span>
+                </div>
+                <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Turn data into growth.</h2>
+                <p class="mt-gutter-xs font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Ads, BI &amp; automation engineered to scale.
+                </p>
+              </article>
+            </div>
+
+            <!-- Floating Side Card Right (International Booking / Time-zone friendly) -->
+            <div data-depth="26" class="depth-layer hidden lg:block absolute right-6 top-16 z-20 w-60 rotate-6 transition-transform duration-surface-enter ease-surface-enter hover:rotate-0">
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest/95 backdrop-blur-md border border-light-outline-variant/40 rounded-xl p-gutter-md shadow-xl">
+                <div class="flex items-center -space-x-2 mb-gutter-sm">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDDwnby7PupSvaOm9100IKESi4F99E12pASBOAochWMhSYDsc3vZyVLqYtVFMkZX221Ke1dy1CpXQeeU9D2J-DI06P46MGHdDO4Ws2wVWM6d_NmTN_KtO-Dn7prye41r7ZuMUHe_CaUfDOIW1Vl19evbYN1n8c2kEBtuxzmAc9RzynwDXmYINra7y4ah4pWZldksenVAWQik9GLsXUMQz8q1w4cG4qEyAhqe9OzNfqDBpZqdbunhXzbeg" alt="Global client" class="w-7 h-7 rounded-full object-cover border-2 border-light-surface-container-lowest" data-stitch-original-src="27be3470d9c7a72d===../../images/client_avatar_1.jpg">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrD4yz9J9a7JW4cw2f6M04v3EZeYgYPXK-YswPYRjLD352ory-GRUIek4po1LEh07pybG0MPF7QvXH-Z2OD_H9ingDFueUW2S25ynTAHIkKvXmgvSNKp3c5Xx0wKE390Z0Wr-f_jXcCzXwnv33i8e9l7l0oqJE-s69UquRetUJfylzlnWXNeZ_VxXp5eVVtRlWWsaO-elYGMQXcu39HXxUl_9xEBbHZ7B_xvlXw-YLs7YRNjuKV3s81JBw" alt="Global founder" class="w-7 h-7 rounded-full object-cover border-2 border-light-surface-container-lowest" data-stitch-original-src="71e159d886cdca3c===../../images/client_avatar_2.jpg">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrA6bUYUF_2cPuH0ej9W7Zcz_hVQAZ-fRYYc52uu5_PlwaAwsNsq1qwUD68liOKpRRKLxJykBHxvDfliGcykzlMBzZaTTKzh8nQmLwy2BuKW_zvu37acvNqva8YXaniN8YLN55r-q8kcDiy3kuKp4GWx-jEK8VbKkx7-lghvISC3LJdXtkFSncLYsxxl6j9kqtmw_wR8h0rEVxq8Pj2RAjmvzxRtZ3l0j3uV-O0Ui2AoBQM_6YjGtDB7Eg" alt="Marketing lead" class="w-7 h-7 rounded-full object-cover border-2 border-light-surface-container-lowest" data-stitch-original-src="50326fb5d26b0a64===../../images/client_avatar_3.jpg">
+                  <span class="w-7 h-7 rounded-full bg-light-surface-container flex items-center justify-center text-light-on-surface font-label text-label-sm border-2 border-light-surface-container-lowest">+</span>
+                </div>
+                <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Any timezone, anytime.</h2>
+                <p class="mt-gutter-xs font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Pick a calendar slot instead of phoning India.
+                </p>
+              </article>
+            </div>
+
+            <!-- CENTERPIECE: Rohith's B&W Head-and-Shoulders Portrait (Face Only) -->
+            <div class="relative z-10 flex items-end justify-center w-full max-w-lg mx-auto perspective-stage">
+              <!-- 3D Orbital Halo Ring -->
+              <div aria-hidden="true" class="orbit-halo pointer-events-none absolute left-1/2 top-1/2 w-[340px] h-[340px] md:w-[440px] md:h-[440px] rounded-full border border-light-outline-variant/45 shadow-sm">
+                <span class="absolute -top-1.5 left-1/2 -translate-x-1/2 w-2.5 h-2.5 rounded-full bg-accent-lime border border-light-outline/40"></span>
+                <span class="absolute -bottom-1.5 left-1/2 -translate-x-1/2 w-2 h-2 rounded-full bg-accent-lavender border border-light-outline/40"></span>
+              </div>
+
+              <img data-depth="10" src="https://lh3.googleusercontent.com/aida/ALJJyrCoBo-oSKnWFrlg1Nm8qk5JBZncJ1_w28MxVKkdaML8C5dPczsF5Cir1RXOJmRKJqLknJaO_wJxTO75KRyHjPbut83KNknq_r1IqNA1Za08sOSoUpTuRe1wI-T0T9fAO0yuJGrglf9I1pBvugOCid_URfGa95YetZTvDnQkuBsbFFMVAw6PmlrxzItqmXqgvAHjihFbT5pZt2KBw_WFSn-hV7Y5oUDdf66RGoXmoE79tLcIfdjd5zjMJ2-SpMU" alt="Dasam Rohith Pavan Kumar portrait" class="depth-layer relative z-10 w-72 md:w-80 h-auto object-cover object-top portrait-fade mix-blend-multiply brightness-105 contrast-105 select-none" data-stitch-original-src="dd232dd683a4c559===../../images/rohith_portrait_bw.jpg">
+
+              <!-- 3D Orbiting Card 1: Top-Left (Ads Marketing) -->
+              <div data-depth="32" class="depth-layer absolute -left-2 md:-left-14 top-12 md:top-16 z-20">
+                <div class="orbit-card-left w-44 md:w-52 bg-light-surface-container-lowest/90 backdrop-blur-md border border-light-outline-variant/40 rounded-lg p-gutter-md shadow-2xl">
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="w-7 h-7 rounded-full bg-accent-lime flex items-center justify-center shrink-0">
+                      <span class="material-symbols-outlined text-title-md text-light-on-surface" aria-hidden="true">campaign</span>
+                    </span>
+                    <div>
+                      <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Ads Marketing</p>
+                      <p class="font-label text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">3.8x Avg ROAS</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 3D Orbiting Card 2: Bottom-Left (BI Dashboard Preview) -->
+              <div data-depth="24" class="depth-layer hidden sm:block absolute -left-4 md:-left-20 bottom-14 z-20">
+                <div class="orbit-card-left w-48 bg-light-surface-container-lowest/95 backdrop-blur-md border border-light-outline-variant/40 rounded-lg p-gutter-sm shadow-2xl" style="animation-delay: -2s;">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCobqOSuWGi4K1aDZVp8oZKQRRtmd-z3iHUTkOM6PbOOMtpX0cMY5-1KbN8RJ9feuoSnWpmG-QL15QIV_DIzvrj6R5NMYWj8BTaGk733OoYzSN9EZEdWRHpRNO3qpkASfltZAG9YsxfJJCbitTf1v3cSqX_8p2ZIvmnPBOgJ6ALCMWpAnvW81xMbnApVPbsHh7somlwu5MS6Zg61LukrRWtqWO-0o9zL9cvCjxbE_V9eDLqxdjqNxxVyP1m1zr7ZA" alt="Business Intelligence dashboard preview" class="w-full h-20 object-cover rounded-sm mb-gutter-xs grayscale" data-stitch-original-src="2876262c0716bdd4===../../images/bi_dashboard_preview.jpg">
+                  <div class="flex items-center justify-between px-gutter-xs">
+                    <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">BI Dashboards</span>
+                    <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">monitoring</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 3D Orbiting Card 3: Front-Center Overlapping (Automation) -->
+              <div data-depth="42" class="depth-layer absolute left-2 md:left-6 bottom-6 z-30">
+                <div class="orbit-card-front w-48 md:w-52 bg-light-surface-container-lowest/90 backdrop-blur-md border border-light-outline-variant/50 rounded-lg p-gutter-md shadow-2xl">
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="w-7 h-7 rounded-full bg-accent-lavender flex items-center justify-center shrink-0">
+                      <span class="material-symbols-outlined text-title-md text-light-on-surface" aria-hidden="true">bolt</span>
+                    </span>
+                    <div>
+                      <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Automation</p>
+                      <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">CRM &amp; AI workflows</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 3D Orbiting Card 4: Right-Top (Consultant & Founder) -->
+              <div data-depth="34" class="depth-layer absolute -right-2 md:-right-16 top-24 z-20">
+                <div class="orbit-card-right w-44 md:w-52 bg-light-surface-container-lowest/90 backdrop-blur-md border border-light-outline-variant/40 rounded-lg p-gutter-md shadow-2xl">
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="w-7 h-7 rounded-full bg-accent-peach flex items-center justify-center shrink-0">
+                      <span class="material-symbols-outlined text-title-md text-light-on-surface" aria-hidden="true">hub</span>
+                    </span>
+                    <div>
+                      <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Consulting</p>
+                      <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Founder strategy</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 3D Orbiting Card 5: Bottom-Right (Videos Preview) -->
+              <div data-depth="26" class="depth-layer hidden sm:block absolute -right-4 md:-right-20 bottom-10 z-20">
+                <div class="orbit-card-right w-44 bg-light-surface-container-lowest/95 backdrop-blur-md border border-light-outline-variant/40 rounded-lg p-gutter-sm shadow-2xl" style="animation-delay: -3s;">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDVnHxa1JV3aWY0PuV6AxTp4iCOhN3gej0V1hCd1pOzOQP5sScagSM-s_W3CitKgzUkhMMcE5Ng0lGKnE8LKispDx7LPchCCMUBQKKz7Yvv7OlFh_ekodNZ3DznnVjlve-rxsqIZhbDbuBDDQmir16uP2e8_MvE7b95A1y-BnOUFL8JlQcDDyCCTRO-f8CGNK9ICN7owuDfJUvKbcq7skJc18wE_u61CLDPparripCUVQg0DsDcSeWp762H0Iw" alt="Founder video production preview" class="w-full h-20 object-cover rounded-sm mb-gutter-xs grayscale" data-stitch-original-src="db58ee4bb709318d===../../images/video_reel_preview.jpg">
+                  <div class="flex items-center justify-between px-gutter-xs">
+                    <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Video Reels</span>
+                    <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">videocam</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Bottom-Left Social Proof (from reference) -->
+            <div class="hidden md:flex flex-col gap-gutter-xs absolute left-6 bottom-6 z-20">
+              <span class="w-4 h-px bg-light-outline-variant"></span>
+              <p class="font-body text-body-md text-light-on-surface-variant max-w-[180px]" data-design-text-token="body-md">
+                Trusted by global founders &amp; teams
+              </p>
+              <div class="flex items-center -space-x-2 mt-gutter-xs">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDDwnby7PupSvaOm9100IKESi4F99E12pASBOAochWMhSYDsc3vZyVLqYtVFMkZX221Ke1dy1CpXQeeU9D2J-DI06P46MGHdDO4Ws2wVWM6d_NmTN_KtO-Dn7prye41r7ZuMUHe_CaUfDOIW1Vl19evbYN1n8c2kEBtuxzmAc9RzynwDXmYINra7y4ah4pWZldksenVAWQik9GLsXUMQz8q1w4cG4qEyAhqe9OzNfqDBpZqdbunhXzbeg" alt="Founder avatar" class="w-7 h-7 rounded-full object-cover border-2 border-light-surface" data-stitch-original-src="27be3470d9c7a72d===../../images/client_avatar_1.jpg">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrD4yz9J9a7JW4cw2f6M04v3EZeYgYPXK-YswPYRjLD352ory-GRUIek4po1LEh07pybG0MPF7QvXH-Z2OD_H9ingDFueUW2S25ynTAHIkKvXmgvSNKp3c5Xx0wKE390Z0Wr-f_jXcCzXwnv33i8e9l7l0oqJE-s69UquRetUJfylzlnWXNeZ_VxXp5eVVtRlWWsaO-elYGMQXcu39HXxUl_9xEBbHZ7B_xvlXw-YLs7YRNjuKV3s81JBw" alt="Founder avatar" class="w-7 h-7 rounded-full object-cover border-2 border-light-surface" data-stitch-original-src="71e159d886cdca3c===../../images/client_avatar_2.jpg">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrA6bUYUF_2cPuH0ej9W7Zcz_hVQAZ-fRYYc52uu5_PlwaAwsNsq1qwUD68liOKpRRKLxJykBHxvDfliGcykzlMBzZaTTKzh8nQmLwy2BuKW_zvu37acvNqva8YXaniN8YLN55r-q8kcDiy3kuKp4GWx-jEK8VbKkx7-lghvISC3LJdXtkFSncLYsxxl6j9kqtmw_wR8h0rEVxq8Pj2RAjmvzxRtZ3l0j3uV-O0Ui2AoBQM_6YjGtDB7Eg" alt="Founder avatar" class="w-7 h-7 rounded-full object-cover border-2 border-light-surface" data-stitch-original-src="50326fb5d26b0a64===../../images/client_avatar_3.jpg">
+                <span class="w-7 h-7 rounded-full bg-light-surface-container flex items-center justify-center font-label text-label-sm text-light-on-surface border-2 border-light-surface">+</span>
+              </div>
+            </div>
+
+            <!-- Bottom-Right Editorial Tag (from reference) -->
+            <div class="hidden md:flex flex-col items-end gap-gutter-xs absolute right-6 bottom-6 z-20 text-right">
+              <span class="material-symbols-outlined text-title-md text-light-on-surface" aria-hidden="true">spark</span>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                Less guesswork.<br><strong class="text-light-on-surface">More clarity.</strong>
+              </p>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS & CAPABILITIES SECTION -->
+      <section id="skills" class="py-section border-t border-light-outline-variant/30 bg-light-surface-container-low/50">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+            <div>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+                Entrepreneur, Consultant <em class="italic font-normal">&amp; Builder.</em>
+              </h2>
+              <p class="mt-gutter-sm font-body text-body-lg text-light-on-surface-variant max-w-2xl" data-design-text-token="body-lg">
+                Full-stack growth execution combining paid acquisition, executive BI reporting, no-code automation, and founder-led video storytelling.
+              </p>
+            </div>
+            <button type="button" onclick="openBookingModal()" class="self-start md:self-auto inline-flex items-center gap-gutter-sm bg-light-primary text-light-on-primary px-gutter-lg py-2.5 rounded-full transition-transform duration-state-change ease-state-change hover:scale-[1.02]">
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Schedule consultation</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">calendar_month</span>
+            </button>
+          </div>
+
+          <div class="perspective-stage grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+            <!-- Skill 1: Ads Marketing -->
+            <article class="tilt-card h-full bg-light-surface-container-lowest border border-light-outline-variant/40 rounded-xl p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
+              <div>
+                <span class="w-10 h-10 rounded-full bg-accent-lime flex items-center justify-center mb-gutter-md">
+                  <span class="material-symbols-outlined text-title-lg text-light-on-surface" aria-hidden="true">ads_click</span>
+                </span>
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Ads Marketing</h3>
+                <p class="mt-gutter-xs font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Meta, Google &amp; LinkedIn performance campaigns engineered for profitable CAC and repeatable creative testing.
+                </p>
+              </div>
+              <span class="font-label text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">META • GOOGLE • ROAS</span>
+            </article>
+
+            <!-- Skill 2: Business Intelligence -->
+            <article class="tilt-card h-full bg-light-surface-container-lowest border border-light-outline-variant/40 rounded-xl p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
+              <div>
+                <span class="w-10 h-10 rounded-full bg-accent-lavender flex items-center justify-center mb-gutter-md">
+                  <span class="material-symbols-outlined text-title-lg text-light-on-surface" aria-hidden="true">insights</span>
+                </span>
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Business Intelligence</h3>
+                <p class="mt-gutter-xs font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Unified Power BI, Looker Studio &amp; SQL pipelines turning scattered ad and CRM data into real-time executive clarity.
+                </p>
+              </div>
+              <span class="font-label text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">POWER BI • SQL • LOOKER</span>
+            </article>
+
+            <!-- Skill 3: Automation -->
+            <article class="tilt-card h-full bg-light-surface-container-lowest border border-light-outline-variant/40 rounded-xl p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
+              <div>
+                <span class="w-10 h-10 rounded-full bg-accent-peach flex items-center justify-center mb-gutter-md">
+                  <span class="material-symbols-outlined text-title-lg text-light-on-surface" aria-hidden="true">precision_manufacturing</span>
+                </span>
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Automation Systems</h3>
+                <p class="mt-gutter-xs font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  End-to-end lead routing, WhatsApp/email sequences, and AI-powered reporting workflows that eliminate manual ops.
+                </p>
+              </div>
+              <span class="font-label text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">N8N • MAKE • WEBHOOKS</span>
+            </article>
+
+            <!-- Skill 4: Video & Creative -->
+            <article class="tilt-card h-full bg-light-surface-container-lowest border border-light-outline-variant/40 rounded-xl p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
+              <div>
+                <span class="w-10 h-10 rounded-full bg-light-surface-container flex items-center justify-center mb-gutter-md">
+                  <span class="material-symbols-outlined text-title-lg text-light-on-surface" aria-hidden="true">movie_edit</span>
+                </span>
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Videos &amp; Storytelling</h3>
+                <p class="mt-gutter-xs font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  High-retention ad creatives, dashboard walkthroughs, and founder reels shared directly inside my mobile app.
+                </p>
+              </div>
+              <span class="font-label text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">REELS • AD CREATIVE • DEMO</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- FOUNDER QUOTE SECTION -->
+      <section aria-label="Founder philosophy" class="py-section border-t border-light-outline-variant/30 bg-light-surface">
+        <div class="max-w-4xl mx-auto px-gutter-md md:px-page-margin text-center">
+          <span class="material-symbols-outlined text-headline-md text-light-on-surface-variant mb-gutter-md" aria-hidden="true">format_quote</span>
+          <blockquote class="font-display text-headline-lg-mobile md:text-headline-lg text-light-on-surface italic text-balance" data-design-text-token="headline-lg">
+            “Data without action is just noise. When ads, business intelligence, and automation work as one system, growth becomes predictable.”
+          </blockquote>
+          <p class="mt-gutter-md font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">
+            DASAM ROHITH PAVAN KUMAR • FOUNDER &amp; GROWTH CONSULTANT
+          </p>
+        </div>
+      </section>
+
+      <!-- DASHBOARDS & VIDEOS SHOWCASE -->
+      <section id="dashboards" class="py-section border-t border-light-outline-variant/30">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+          <div class="perspective-stage grid grid-cols-1 lg:grid-cols-2 gap-gutter-xl items-stretch">
+
+            <!-- Left: Created Dashboards Showcase -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="tilt-card h-full bg-light-surface-container-lowest border border-light-outline-variant/40 rounded-xl p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-lg">
+              <div>
+                <div class="flex items-center justify-between gap-gutter-sm mb-gutter-md">
+                  <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">CREATED DASHBOARDS</span>
+                  <span class="px-gutter-sm py-1 rounded-full bg-accent-lime font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Live BI</span>
+                </div>
+                <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">
+                  Executive Growth &amp; Attribution Suite
+                </h3>
+                <p class="mt-gutter-xs font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Real-time revenue, multi-channel ad spend, and automated cohort retention built for founders who need instant answers.
+                </p>
+                <div class="mt-gutter-md overflow-hidden rounded-md border border-light-outline-variant/30">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCobqOSuWGi4K1aDZVp8oZKQRRtmd-z3iHUTkOM6PbOOMtpX0cMY5-1KbN8RJ9feuoSnWpmG-QL15QIV_DIzvrj6R5NMYWj8BTaGk733OoYzSN9EZEdWRHpRNO3qpkASfltZAG9YsxfJJCbitTf1v3cSqX_8p2ZIvmnPBOgJ6ALCMWpAnvW81xMbnApVPbsHh7somlwu5MS6Zg61LukrRWtqWO-0o9zL9cvCjxbE_V9eDLqxdjqNxxVyP1m1zr7ZA" alt="BI Dashboard built by Rohith Dasam" class="w-full h-56 object-cover" data-stitch-original-src="2876262c0716bdd4===../../images/bi_dashboard_preview.jpg">
+                </div>
+              </div>
+              <footer class="flex items-center justify-between gap-gutter-md pt-gutter-sm border-t border-light-outline-variant/30">
+                <div class="flex items-center gap-gutter-lg">
+                  <div>
+                    <p class="font-title text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">18h/wk</p>
+                    <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Reporting saved</p>
+                  </div>
+                  <div>
+                    <p class="font-title text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">3.8x</p>
+                    <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Blended ROAS</p>
+                  </div>
+                </div>
+                <button type="button" onclick="openBookingModal()" class="inline-flex items-center gap-gutter-xs bg-light-primary text-light-on-primary px-gutter-md py-2 rounded-full transition-transform duration-state-change ease-state-change hover:scale-[1.02]">
+                  <span class="font-label text-label-lg" data-design-text-token="label-lg">Request demo</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Right: Created Videos & App Follow Showcase -->
+            <article id="videos" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="tilt-card h-full bg-light-surface-container-lowest border border-light-outline-variant/40 rounded-xl p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-lg">
+              <div>
+                <div class="flex items-center justify-between gap-gutter-sm mb-gutter-md">
+                  <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">VIDEOS &amp; PHOTOS</span>
+                  <span class="px-gutter-sm py-1 rounded-full bg-accent-lavender font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">In-App Feed</span>
+                </div>
+                <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">
+                  Founder Reels &amp; Behind-the-Scenes
+                </h3>
+                <p class="mt-gutter-xs font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Install the app to follow my latest photos, automation breakdowns, and ad creative case study videos as they drop.
+                </p>
+                <div class="mt-gutter-md relative overflow-hidden rounded-md border border-light-outline-variant/30 group">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDVnHxa1JV3aWY0PuV6AxTp4iCOhN3gej0V1hCd1pOzOQP5sScagSM-s_W3CitKgzUkhMMcE5Ng0lGKnE8LKispDx7LPchCCMUBQKKz7Yvv7OlFh_ekodNZ3DznnVjlve-rxsqIZhbDbuBDDQmir16uP2e8_MvE7b95A1y-BnOUFL8JlQcDDyCCTRO-f8CGNK9ICN7owuDfJUvKbcq7skJc18wE_u61CLDPparripCUVQg0DsDcSeWp762H0Iw" alt="Video reel studio preview" class="w-full h-56 object-cover transition-transform duration-surface-enter group-hover:scale-[1.03]" data-stitch-original-src="db58ee4bb709318d===../../images/video_reel_preview.jpg">
+                  <button type="button" onclick="openInstallModal()" aria-label="Open app to watch videos" class="absolute inset-0 flex items-center justify-center bg-light-primary/20 hover:bg-light-primary/30 transition-colors">
+                    <span class="w-14 h-14 rounded-full bg-light-surface-container-lowest text-light-on-surface flex items-center justify-center shadow-xl">
+                      <span class="material-symbols-outlined text-headline-md" aria-hidden="true">play_arrow</span>
+                    </span>
+                  </button>
+                </div>
+              </div>
+              <footer class="flex items-center justify-between gap-gutter-md pt-gutter-sm border-t border-light-outline-variant/30">
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  New weekly reels &amp; photo updates
+                </p>
+                <button type="button" onclick="openInstallModal()" class="inline-flex items-center gap-gutter-xs bg-light-primary text-light-on-primary px-gutter-md py-2 rounded-full transition-transform duration-state-change ease-state-change hover:scale-[1.02]">
+                  <span class="font-label text-label-lg" data-design-text-token="label-lg">Install the app</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+                </button>
+              </footer>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- CONTACT & FOOTER -->
+    <footer id="contact" class="border-t border-light-outline-variant/40 bg-light-surface-container-low py-section">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-xl items-center">
+          <div>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+              Let’s build your <em class="italic font-normal">next growth system.</em>
+            </h2>
+            <p class="mt-gutter-sm font-body text-body-lg text-light-on-surface-variant max-w-lg" data-design-text-token="body-lg">
+              Clients abroad can pick a convenient time slot in their local timezone instead of phoning India directly.
+            </p>
+            <div class="mt-gutter-lg flex flex-wrap items-center gap-gutter-md">
+              <button type="button" onclick="openBookingModal()" class="inline-flex items-center gap-gutter-sm bg-light-primary text-light-on-primary px-gutter-lg py-3 rounded-full shadow-md transition-transform duration-state-change ease-state-change hover:scale-[1.02]">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Book a call</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </button>
+              <a href="https://www.linkedin.com/in/rohith-dasam-1060b6365" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-sm bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant/60 px-gutter-lg py-3 rounded-full transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">LinkedIn Profile</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant/40 rounded-xl p-gutter-lg shadow-sm grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg">
+            <div>
+              <p class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">FOUNDER</p>
+              <p class="mt-gutter-xs font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Dasam Rohith Pavan Kumar</p>
+              <p class="mt-gutter-xs font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Entrepreneur • Consultant • Founder</p>
+            </div>
+            <div>
+              <p class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">DIRECT EMAIL</p>
+              <a href="mailto:dasamrohit2007@gmail.com" class="mt-gutter-xs block font-title text-title-md text-light-on-surface underline decoration-light-outline-variant underline-offset-4 hover:decoration-light-primary break-all" data-design-text-token="title-md">
+                dasamrohit2007@gmail.com
+              </a>
+              <p class="mt-gutter-xs font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">India (IST +05:30) • Global Remote</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- BOOK A CALL MODAL (Time-zone friendly for international clients) -->
+  <dialog id="booking-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="booking-modal-title" aria-describedby="booking-modal-desc" class="bg-light-surface-container-lowest text-light-on-surface rounded-xl border border-light-outline-variant/50 p-gutter-xl shadow-2xl max-w-md w-full backdrop:bg-light-primary/40">
+    <header class="flex items-start justify-between gap-gutter-md mb-gutter-md">
+      <div>
+        <h2 id="booking-modal-title" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Book a discovery call</h2>
+        <p id="booking-modal-desc" class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+          Pick a time in your local timezone — automatically synced with India (IST).
+        </p>
+      </div>
+      <button type="button" onclick="closeBookingModal()" aria-label="Close dialog" class="w-9 h-9 rounded-full bg-light-surface-container-low text-light-on-surface flex items-center justify-center shrink-0 hover:bg-light-surface-container">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+      </button>
+    </header>
+
+    <form onsubmit="confirmBooking(event)" class="flex flex-col gap-gutter-md">
+      <div>
+        <label for="tz-select" class="block font-label text-label-md text-light-on-surface-variant mb-gutter-xs" data-design-text-token="label-md">YOUR TIMEZONE</label>
+        <select id="tz-select" onchange="updateTimezoneSlots()" class="w-full rounded-md border-light-outline-variant bg-light-surface-container-low font-body text-body-md text-light-on-surface">
+          <option value="EST">US Eastern (EST / UTC-5)</option>
+          <option value="GMT">United Kingdom (GMT / UTC+0)</option>
+          <option value="CET">Central Europe (CET / UTC+1)</option>
+          <option value="GST">Dubai / UAE (GST / UTC+4)</option>
+          <option value="SGT">Singapore (SGT / UTC+8)</option>
+          <option value="IST">India (IST / UTC+5:30)</option>
+        </select>
+      </div>
+
+      <div>
+        <span class="block font-label text-label-md text-light-on-surface-variant mb-gutter-xs" data-design-text-token="label-md">AVAILABLE 30-MIN SLOTS</span>
+        <div id="slot-grid" class="grid grid-cols-2 gap-gutter-sm">
+          <button type="button" onclick="selectSlot(this)" class="slot-btn px-gutter-md py-2 rounded-md border border-light-primary bg-light-primary text-light-on-primary font-label text-label-md tabular-nums">09:00 AM (7:30 PM IST)</button>
+          <button type="button" onclick="selectSlot(this)" class="slot-btn px-gutter-md py-2 rounded-md border border-light-outline-variant bg-light-surface-container-low text-light-on-surface font-label text-label-md tabular-nums">10:30 AM (9:00 PM IST)</button>
+          <button type="button" onclick="selectSlot(this)" class="slot-btn px-gutter-md py-2 rounded-md border border-light-outline-variant bg-light-surface-container-low text-light-on-surface font-label text-label-md tabular-nums">12:00 PM (10:30 PM IST)</button>
+          <button type="button" onclick="selectSlot(this)" class="slot-btn px-gutter-md py-2 rounded-md border border-light-outline-variant bg-light-surface-container-low text-light-on-surface font-label text-label-md tabular-nums">08:00 AM (6:30 PM IST)</button>
+        </div>
+      </div>
+
+      <div>
+        <label for="client-email" class="block font-label text-label-md text-light-on-surface-variant mb-gutter-xs" data-design-text-token="label-md">YOUR EMAIL</label>
+        <input id="client-email" type="email" required placeholder="you@company.com" class="w-full rounded-md border-light-outline-variant bg-light-surface-container-low font-body text-body-md text-light-on-surface">
+      </div>
+
+      <p id="booking-confirmation" class="hidden font-body text-body-md text-light-on-surface bg-accent-lime/50 p-gutter-sm rounded-md" hidden></p>
+
+      <footer class="flex items-center justify-end gap-gutter-sm pt-gutter-sm">
+        <button type="button" onclick="closeBookingModal()" class="px-gutter-md py-2 rounded-full bg-light-surface-container text-light-on-surface">
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Cancel</span>
+        </button>
+        <button type="submit" class="px-gutter-lg py-2 rounded-full bg-light-primary text-light-on-primary">
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Confirm call</span>
+        </button>
+      </footer>
+    </form>
+  </dialog>
+
+  <!-- INSTALL THE APP MODAL -->
+  <dialog id="install-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="install-modal-title" class="bg-light-surface-container-lowest text-light-on-surface rounded-xl border border-light-outline-variant/50 p-gutter-xl shadow-2xl max-w-md w-full backdrop:bg-light-primary/40">
+    <header class="flex items-start justify-between gap-gutter-md mb-gutter-md">
+      <div>
+        <h2 id="install-modal-title" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Install the app</h2>
+        <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+          Follow Dasam Rohith’s latest photos, dashboard walkthroughs, and founder videos.
+        </p>
+      </div>
+      <button type="button" onclick="closeInstallModal()" aria-label="Close dialog" class="w-9 h-9 rounded-full bg-light-surface-container-low text-light-on-surface flex items-center justify-center shrink-0 hover:bg-light-surface-container">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+      </button>
+    </header>
+
+    <div class="flex flex-col gap-gutter-sm mb-gutter-lg">
+      <div class="flex items-center justify-between p-gutter-md rounded-lg bg-light-surface-container-low border border-light-outline-variant/40">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-title-lg text-light-on-surface" aria-hidden="true">smartphone</span>
+          <div>
+            <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Rohith Dasam Feed App</p>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Photos, video reels &amp; live updates</p>
+          </div>
+        </div>
+        <span class="px-gutter-sm py-1 rounded-full bg-accent-lime font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">iOS &amp; Android</span>
+      </div>
+    </div>
+
+    <footer class="flex items-center justify-end gap-gutter-sm">
+      <button type="button" onclick="closeInstallModal()" class="px-gutter-md py-2 rounded-full bg-light-surface-container text-light-on-surface">
+        <span class="font-label text-label-lg" data-design-text-token="label-lg">Close</span>
+      </button>
+      <a href="https://www.linkedin.com/in/rohith-dasam-1060b6365" target="_blank" rel="noopener noreferrer" class="px-gutter-lg py-2 rounded-full bg-light-primary text-light-on-primary">
+        <span class="font-label text-label-lg" data-design-text-token="label-lg">Get App Link</span>
+      </a>
+    </footer>
+  </dialog>
+
+  <script>
+    // Animated cycling words for roles & skills
+    const roleWords = ['Entrepreneur', 'Consultant', 'Founder', 'BI Architect', 'Ads Strategist'];
+    const heroWords = ['brands.', 'dashboards.', 'automations.', 'campaigns.'];
+    let roleIdx = 0;
+
+    setInterval(() => {
+      roleIdx = (roleIdx + 1) % roleWords.length;
+      const roleEl = document.getElementById('animated-role-word');
+      const heroEl = document.getElementById('animated-hero-word');
+      if (roleEl) {
+        roleEl.classList.remove('word-cycle-active');
+        void roleEl.offsetWidth;
+        roleEl.textContent = roleWords[roleIdx];
+        roleEl.classList.add('word-cycle-active');
+      }
+      if (heroEl) {
+        heroEl.classList.remove('word-cycle-active');
+        void heroEl.offsetWidth;
+        heroEl.textContent = heroWords[roleIdx % heroWords.length];
+        heroEl.classList.add('word-cycle-active');
+      }
+    }, 2800);
+
+    // Multi-layer 3D mouse parallax on hero stage + 3D tilt cards
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const stage = document.getElementById('hero-3d-stage');
+    if (stage && !prefersReducedMotion) {
+      const depthLayers = stage.querySelectorAll('[data-depth]');
+      stage.addEventListener('mousemove', (e) => {
+        const rect = stage.getBoundingClientRect();
+        const x = (e.clientX - rect.left) / rect.width - 0.5;
+        const y = (e.clientY - rect.top) / rect.height - 0.5;
+        stage.style.transform = `rotateY(${x * 4}deg) rotateX(${-y * 3}deg)`;
+        depthLayers.forEach((layer) => {
+          const depth = parseFloat(layer.getAttribute('data-depth') || '16');
+          layer.style.transform = `translate3d(${x * depth}px, ${y * depth * 0.7}px, ${depth * 0.6}px) rotateY(${x * 5}deg) rotateX(${-y * 4}deg)`;
+        });
+      });
+      stage.addEventListener('mouseleave', () => {
+        stage.style.transform = 'rotateY(0deg) rotateX(0deg)';
+        depthLayers.forEach((layer) => {
+          layer.style.transform = 'translate3d(0px, 0px, 0px) rotateY(0deg) rotateX(0deg)';
+        });
+      });
+    }
+
+    if (!prefersReducedMotion) {
+      document.querySelectorAll('.tilt-card').forEach((card) => {
+        card.addEventListener('mousemove', (e) => {
+          const rect = card.getBoundingClientRect();
+          const x = (e.clientX - rect.left) / rect.width - 0.5;
+          const y = (e.clientY - rect.top) / rect.height - 0.5;
+          card.style.transform = `rotateY(${x * 9}deg) rotateX(${-y * 9}deg) scale3d(1.015, 1.015, 1.015)`;
+        });
+        card.addEventListener('mouseleave', () => {
+          card.style.transform = 'rotateY(0deg) rotateX(0deg) scale3d(1, 1, 1)';
+        });
+      });
+    }
+
+    // Modal controls
+    const bookingModal = document.getElementById('booking-modal');
+    const installModal = document.getElementById('install-modal');
+
+    function openBookingModal() {
+      if (bookingModal && typeof bookingModal.showModal === 'function') {
+        bookingModal.showModal();
+      }
+    }
+    function closeBookingModal() {
+      if (bookingModal) bookingModal.close();
+    }
+    function openInstallModal() {
+      if (installModal && typeof installModal.showModal === 'function') {
+        installModal.showModal();
+      }
+    }
+    function closeInstallModal() {
+      if (installModal) installModal.close();
+    }
+
+    const tzSlots = {
+      EST: ['08:00 AM (6:30 PM IST)', '09:00 AM (7:30 PM IST)', '10:30 AM (9:00 PM IST)', '12:00 PM (10:30 PM IST)'],
+      GMT: ['09:00 AM (2:30 PM IST)', '11:30 AM (5:00 PM IST)', '02:00 PM (7:30 PM IST)', '04:30 PM (10:00 PM IST)'],
+      CET: ['10:00 AM (2:30 PM IST)', '12:30 PM (5:00 PM IST)', '03:00 PM (7:30 PM IST)', '05:30 PM (10:00 PM IST)'],
+      GST: ['10:00 AM (11:30 AM IST)', '01:00 PM (2:30 PM IST)', '04:00 PM (5:30 PM IST)', '07:00 PM (8:30 PM IST)'],
+      SGT: ['11:00 AM (8:30 AM IST)', '02:00 PM (11:30 AM IST)', '05:00 PM (2:30 PM IST)', '08:00 PM (5:30 PM IST)'],
+      IST: ['11:00 AM IST', '02:30 PM IST', '05:00 PM IST', '07:30 PM IST']
+    };
+
+    function updateTimezoneSlots() {
+      const tz = document.getElementById('tz-select').value;
+      const grid = document.getElementById('slot-grid');
+      const slots = tzSlots[tz] || tzSlots.EST;
+      grid.innerHTML = slots.map((label, i) => `
+        <button type="button" onclick="selectSlot(this)" class="slot-btn px-gutter-md py-2 rounded-md border ${i === 0 ? 'border-light-primary bg-light-primary text-light-on-primary' : 'border-light-outline-variant bg-light-surface-container-low text-light-on-surface'} font-label text-label-md tabular-nums">${label}</button>
+      `).join('');
+    }
+
+    function selectSlot(btn) {
+      document.querySelectorAll('.slot-btn').forEach(b => {
+        b.classList.remove('border-light-primary', 'bg-light-primary', 'text-light-on-primary');
+        b.classList.add('border-light-outline-variant', 'bg-light-surface-container-low', 'text-light-on-surface');
+      });
+      btn.classList.remove('border-light-outline-variant', 'bg-light-surface-container-low', 'text-light-on-surface');
+      btn.classList.add('border-light-primary', 'bg-light-primary', 'text-light-on-primary');
+    }
+
+    function confirmBooking(e) {
+      e.preventDefault();
+      const conf = document.getElementById('booking-confirmation');
+      const activeSlot = document.querySelector('.slot-btn.bg-light-primary');
+      conf.textContent = `Request sent for ${activeSlot ? activeSlot.textContent : 'your selected time'}. Calendar invite will arrive from dasamrohit2007@gmail.com.`;
+      conf.classList.remove('hidden');
+      conf.removeAttribute('hidden');
+    }
+  </script>
+
+
+</body></html>
